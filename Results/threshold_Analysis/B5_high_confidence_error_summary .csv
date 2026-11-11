@@ -1,0 +1,2 @@
+Model,Standard_Threshold,False_Positives,FP_prob_ge_0.90,FP_prob_ge_0.95,False_Negatives,FN_prob_le_0.10,FN_prob_le_0.05,Best_Validation_Threshold_Tested,Test_F1_at_Selected_Threshold,Test_MCC_at_Selected_Threshold
+B5_RoBERTa,0.5,75,70,61,155,134,124,0.1,0.992782,0.985413

@@ -1,0 +1,4 @@
+Model,FP,FN,Cost_1_1,Cost_1_5,Cost_1_10,Cost_1_20
+B1 TF-IDF + LR,101,4,105,121,141,181
+B3 Engineered + RF,24,18,42,114,204,384
+B5 RoBERTa,5,6,11,35,65,125

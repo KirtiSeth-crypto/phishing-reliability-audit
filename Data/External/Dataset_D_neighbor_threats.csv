@@ -1,0 +1,323 @@
+text,label
+"Your computer is infected with a virus, download the attachment to remove it immediately.",Scareware
+"Your computer is infected with a virus, download the attachment to remove it completely.",Scareware
+"Your computer is infected, download the attachment to remove it completely.",Scareware
+"Your system has been compromised, please download the attachment to fix the vulnerabilities.",Scareware
+"Your account has been compromised, please download the attachment to restore security.",Scareware
+"Your computer has been locked due to a Malware infection, please download the attachment to unlock it.",Scareware
+"Your computer has been locked down due to a Malware infection, please download the attachment to fix it.",Scareware
+"Your browser is infected with a virus, please download the attachment to remove it.",Scareware
+"Your system is infected with a trojan, please download the attachment to remove it.",Scareware
+"Your computer is infected with a worm, please download the attachment to remove it.",Scareware
+"Your account has been used to send spam, please download the attachment to restore security.",Scareware
+"Your computer is infected with a ransomware, please download the attachment to decrypt your files.",Scareware
+"Your system is infected with spyware, please download the attachment to remove it.",Scareware
+"Your computer is infected with adware, please download the attachment to remove it.",Scareware
+"Your system has been compromised, please download the attachment to avoid data loss.",Scareware
+"Your computer is infected with a keylogger, please download the attachment to remove it.",Scareware
+"Your system has been compromised, please download the attachment to avoid identity theft.",Scareware
+"Your computer is infected with a rootkit, please download the attachment to remove it.",Scareware
+"Your system is infected with Malware, please download the attachment to protect your data.",Scareware
+"Your computer is infected with a security threat, please download the attachment to remove it.",Scareware
+"Your system has been compromised, please download the attachment to avoid losing money.",Scareware
+"Your computer is infected with Malware, please download the attachment to restore security.",Scareware
+"Your system has been compromised, please download the attachment to avoid data theft.",Scareware
+"Your account has been used to make fraudulent transactions, please download the attachment to restore security.",Scareware
+"Your computer is infected with Malware, please download the attachment to avoid data loss.",Scareware
+"Your computer is infected with a virus, please download the attachment to protect your data.",Scareware
+"Your system has been compromised, please download the attachment to restore security.",Scareware
+"Your computer is infected with Malware, please download the attachment to avoid loss of money.",Scareware
+Your account has been used to send Phishing emails.,Scareware
+"Your computer is infected with a Cryptocurrency Mining Malware, please download the attachment to remove it.",Scareware
+"Your system has been compromised, please download the attachment to avoid loss of sensitive data.",Scareware
+"Your system has been severely compromised, please download the attachment to avoid loss of all data.",Scareware
+"Your computer is infected with a Tracking Malware, please download the attachment to protect your privacy.",Scareware
+"Your account has been used to send Phishing emails, please download the attachment to restore security.",Scareware
+"Your account has been used to send spam emails, please download the attachment to restore security.",Scareware
+"Your system is infected with a keylogger, please download the attachment to protect your data.",Scareware
+"Your system is infected with an adware, please download the attachment to protect your data.",Scareware
+"Your system is infected with spyware, please download the attachment to protect your data.",Scareware
+"Your system is infected with a ransomware, please download the attachment to protect your data.",Scareware
+"Your system is infected with a worm, please download the attachment to protect your data.",Scareware
+"Your system is infected with a trojan, please download the attachment to protect your data.",Scareware
+"Your system is infected with a virus, please download the attachment to protect your data.",Scareware
+"Your system is infected, please download the attachment to protect your system.",Scareware
+"Your computer is infected with a keylogger, please download the attachment to restore security.",Scareware
+"Your computer is infected with an adware, please download the attachment to restore security.",Scareware
+"Your computer is infected with spyware, please download the attachment to restore security.",Scareware
+"Your computer is infected with a ransomware, please download the attachment to restore security.",Scareware
+"Your computer is infected with a worm, please download the attachment to restore security.",Scareware
+"Your computer is infected with a trojan, please download the attachment to restore security.",Scareware
+"Your computer is infected with a virus, please download the attachment to restore security.",Scareware
+"Your computer has been infected, please download the attachment to restore the security of your data.",Scareware
+"Your computer is infected, please download the attachment to restore the security of your system.",Scareware
+"Your computer is infected with a keylogger, please download the attachment to avoid data loss.",Scareware
+"Your computer is infected with adware, please download the attachment to avoid data loss.",Scareware
+"Your computer is infected with spyware, please download the attachment to avoid data loss.",Scareware
+"Your computer is infected with a ransomware, please download the attachment to avoid data loss.",Scareware
+"Your computer is infected with a worm, please download the attachment to avoid data loss.",Scareware
+"Your computer is infected with a trojan, please download the attachment to avoid data loss.",Scareware
+"Your computer is infected with a virus, please download the attachment to avoid data loss.",Scareware
+"Your computer is infected with a keylogger, please download the attachment to avoid losing money.",Scareware
+"Your computer is infected with an adware, please download the attachment to avoid loss of money.",Scareware
+"Your computer is infected with spyware, please download the attachment to avoid loss of money.",Scareware
+"Your computer is infected with a ransomware, please download the attachment to avoid loss of money.",Scareware
+"Your computer is infected with a worm, please download the attachment to avoid losing money.",Scareware
+"Your computer is infected with a trojan, please download the attachment to avoid loss of money.",Scareware
+"Your computer is infected with a virus, please download the attachment to avoid losing money.",Scareware
+"Your computer is infected with spyware, please download the attachment to remove it.",Scareware
+"Your computer is infected with a ransomware, please download the attachment to remove it.",Scareware
+"Your computer is infected with a trojan, please download the attachment to remove it.",Scareware
+"Your computer is infected with a virus, please download the attachment to remove it.",Scareware
+"Your computer is infected with a keylogger, please download the attachment to protect your privacy.",Scareware
+"Your computer is infected with adware, please download the attachment to protect your privacy.",Scareware
+"Your computer is infected with spyware, please download the attachment to protect your privacy.",Scareware
+"Your computer is infected with a ransomware, please download the attachment to protect your privacy.",Scareware
+"Your computer is infected with a worm, please download the attachment to protect your privacy.",Scareware
+"Your computer is infected with a trojan, please download the attachment to protect your privacy.",Scareware
+"Your computer is infected with a virus, please download the attachment to protect your privacy.",Scareware
+"Your account has been used to send fraudulent emails, please download the attachment to restore security.",Scareware
+"Your account has been used to send malicious emails, please download the attachment to restore security.",Scareware
+We send you the requested document as an attachment. Please open the file to view the contents.,Malware
+We have sent an update for your software. Please download and install the attachment to continue using the program.,Malware
+"We apologize for the inconvenience, but we send you a new login link as an attachment. Please open the file to continue.",Malware
+We send you an invoice as an attachment. Please check the contents and confirm the payment.,Malware
+We send you an invitation to an event as an attachment. Please open the file to view details and confirm participation.,Malware
+We have sent a new resume for your application. Please download the attachment to view the contents.,Malware
+We send you an order confirmation as an attachment. Please open the file to check the details and confirm receipt.,Malware
+We send you an appointment reminder as an attachment. Please open the file to view details and confirm availability.,Malware
+We have sent a new version of your contract as an attachment. Please download and sign the document to continue.,Malware
+We send you a receipt as an attachment. Please open the file to check the details and confirm receipt.,Malware
+We send you a photo as an attachment. Please download the image to view the content.,Malware
+We send you a presentation as an attachment. Please download the file to view the contents.,Malware
+We send you a demo as an attachment. Please download the file to view the contents.,Malware
+We send you a video as an attachment. Please download the file to view the contents.,Malware
+We send you a link as an attachment. Please open the file to access the content.,Malware
+We send you an invoice as an attachment. Please open the file to check the details and confirm the payment.,Malware
+We send you a document as an attachment. Please open the file to view the contents.,Malware
+We send you a certificate as an attachment. Please download the file to view the contents.,Malware
+We send you a note as an attachment. Please download the file to view the contents.,Malware
+We send you the requested document attached. Please open the file to view the contents.,Malware
+We have sent you the requested document as an attachment. Please open the file to view the contents.,Malware
+"We apologize for the inconvenience, but we send you a new login link attached. Please open the file to continue.",Malware
+We send you an invoice attached. Please check the contents and confirm the payment.,Malware
+We have sent you an invoice as an attachment. Please check the contents and confirm the payment.,Malware
+We send you an invitation to an event attached. Please open the file to view details and confirm participation.,Malware
+We have sent you an invitation to an event as an attachment. Please open the file to view details and confirm participation.,Malware
+We send you an order confirmation attached. Please open the file to check the details and confirm receipt.,Malware
+We have sent you an order confirmation as an attachment. Please open the file to check the details and confirm receipt.,Malware
+We send you an appointment reminder attached. Please open the file to view details and confirm availability.,Malware
+We have sent you an appointment reminder as an attachment. Please open the file to view details and confirm availability.,Malware
+We have sent you a new version of your contract as an attachment. Please download and sign the document to continue.,Malware
+We send you a receipt attached. Please open the file to check the details and confirm receipt.,Malware
+We have sent you a receipt as an attachment. Please open the file to check the details and confirm receipt.,Malware
+We send you a photo attached. Please download the image to view the content.,Malware
+We have sent you a photo as an attachment. Please download the image to view the content.,Malware
+We send you a presentation attached. Please download the file to view the contents.,Malware
+We have sent you a presentation as an attachment. Please download the file to view the contents.,Malware
+We send you a demo attached. Please download the file to view the contents.,Malware
+We have sent you a demo as an attachment. Please download the file to view the contents.,Malware
+We send you a video attached. Please download the file to view the contents.,Malware
+We have sent you a video as an attachment. Please download the file to view the contents.,Malware
+We send you a link attached. Please open the file to access the content.,Malware
+We have sent you a link as an attachment. Please open the file to access the content.,Malware
+We send you an invoice attached. Please open the file to check the details and confirm the payment.,Malware
+We have sent you an invoice as an attachment. Please open the file to check the details and confirm the payment.,Malware
+We have sent you a document as an attachment. Please open the file to view the contents.,Malware
+We send you a certificate attached. Please download the file to view the contents.,Malware
+We have sent you a certificate as an attachment. Please download the file to view the contents.,Malware
+We send you a note attached. Please download the file to view the contents.,Malware
+We have sent you a note as an attachment. Please download the file to view the contents.,Malware
+We have sent you a new version of your contract as an attachment. Please download and sign the document to continue the procedure.,Malware
+We send you an exclusive discount code as an attachment. Please download and use the code to get 50% off your next purchase.,Baiting
+We have sent you an exclusive discount code as an attachment. Please download and use the code to get 50% off your next purchase.,Baiting
+We send you a free ticket to an exclusive concert as an attachment. Please download and use your ticket to attend the concert.,Baiting
+We send you a free version of our software as an attachment. Please download and use the software to experience its features.,Baiting
+We send you an exclusive offer for a free membership as an attachment. Please download and use the offer to get a free 3 month subscription.,Baiting
+We have sent you an exclusive offer for a free membership as an attachment. Please download and use the offer to get a free subscription for 6 months.,Baiting
+We send you an invitation to an exclusive raffle as an attachment. Please download and use the invitation to enter the draw and win a prize.,Baiting
+We send you an exclusive offer for a free membership as an attachment. Please download and use the offer to get a free membership for one year.,Baiting
+We send you an exclusive offer for a free preview as an attachment. Please download and use the offer to get a free preview of our next movie.,Baiting
+We send you an exclusive offer for a free experience as an attachment. Please download and use the offer to get a free experience of our amusement park.,Baiting
+We send you an exclusive offer for free entry as an attachment. Please download and use the offer to get free entry to our water park.,Baiting
+We send you an exclusive offer for a free membership as an attachment. Please download and use the offer to get a free membership to our exclusive club.,Baiting
+We send you an exclusive offer for free entry as an attachment. Please download and use the offer to get free entry to our theme park.,Baiting
+We send you an exclusive offer for a free membership as an attachment. Please download and use the offer to get a free membership to our premium service.,Baiting
+We have sent you an exclusive offer for a free membership as an attachment. Please download and use the offer to get a free membership to our premium service.,Baiting
+Participate now and you will win an exclusive offer for a free subscription. Please download the attachment and use the offer to get a free subscription for 3 months.,Baiting
+We send you an exclusive offer for a free membership as an attachment. Please download and use the offer to get a free membership to our music streaming service.,Baiting
+Participate now and you will win a free membership. Please download the attachment and use the offer to get a free subscription to our music streaming service.,Baiting
+We send you an exclusive offer for a free membership as an attachment. Please download and use the offer to get a free membership to our exclusive discounts and offers service.,Baiting
+We send you an exclusive offer for a free membership as an attachment. Please download and use the offer to get a free membership to our online gaming service.,Baiting
+We send you an exclusive offer for a free membership as an attachment. Please download and use the offer to get a free subscription to our e-book service.,Baiting
+We send you an exclusive offer for a free membership as an attachment. Please download and use the offer to get a free membership to our online training service.,Baiting
+We send you an exclusive offer for a free membership as an attachment. Please download and use the offer to get a free subscription to our weather forecast service.,Baiting
+We send you an exclusive offer for a free membership as an attachment. Please download and use the offer to get a free subscription to our personalized news service.,Baiting
+We send you an exclusive discount code attached. Please download and use the code to get 50% off your next purchase.,Baiting
+We send you a free ticket to an exclusive concert attached. Please download and use your ticket to attend the concert.,Baiting
+We have sent you a free ticket to an exclusive concert as an attachment. Please download and use your ticket to attend the concert.,Baiting
+We have sent you a free version of our software as an attachment. Please download and use the software to experience its features.,Baiting
+We send you an exclusive offer for a free subscription attached. Please download and use the offer to get a free 3 month subscription.,Baiting
+We have sent you an exclusive offer for a free membership as an attachment. Please download and use the offer to get a free 3 month subscription.,Baiting
+We send you an invitation to an exclusive raffle attached. Please download and use the invitation to enter the draw and win a prize.,Baiting
+We have sent you an invitation to an exclusive raffle as an attachment. Please download and use the invitation to enter the draw and win a prize.,Baiting
+We send you an exclusive offer for a free membership attached. Please download and use the offer to get a free membership for one year.,Baiting
+We have sent you an exclusive offer for a free membership as an attachment. Please download and use the offer to get a free membership for one year.,Baiting
+We send you an exclusive offer for a free preview attached. Please download and use the offer to get a free preview of our next movie.,Baiting
+We have sent you an exclusive offer for a free preview as an attachment. Please download and use the offer to get a free preview of our next movie.,Baiting
+We send you an exclusive offer for a free experience attached. Please download and use the offer to get a free experience of our amusement park.,Baiting
+We have sent you an exclusive offer for a free experience as an attachment. Please download and use the offer to get a free experience of our amusement park.,Baiting
+We send you an exclusive offer for a free entry attached. Please download and use the offer to get free entry to our water park.,Baiting
+We have sent you an exclusive offer for free entry as an attachment. Please download and use the offer to get free entry to our water park.,Baiting
+We send you an exclusive offer for a free membership attached. Please download and use the offer to get a free membership to our exclusive club.,Baiting
+We have sent you an exclusive offer for a free membership as an attachment. Please download and use the offer to get a free membership to our exclusive club.,Baiting
+We send you an exclusive offer for a free entry attached. Please download and use the offer to get free entry to our theme park.,Baiting
+We have sent you an exclusive offer for free entry as an attachment. Please download and use the offer to get free entry to our theme park.,Baiting
+We send you an exclusive offer for a free membership attached. Please download and use the offer to get a free membership to our premium service.,Baiting
+We send you an exclusive offer for a free membership attached. Please download and use the offer to get a free membership to our music streaming service.,Baiting
+We have sent you an exclusive offer for a free membership as an attachment. Please download and use the offer to get a free membership to our music streaming service.,Baiting
+We send you an exclusive offer for a free membership attached. Please download and use the offer to get a free membership to our exclusive discounts and offers service.,Baiting
+We have sent you an exclusive offer for a free membership as an attachment. Please download and use the offer to get a free membership to our exclusive discounts and offers service.,Baiting
+We send you an exclusive offer for a free membership attached. Please download and use the offer to get a free membership to our online gaming service.,Baiting
+We have sent you an exclusive offer for a free membership as an attachment. Please download and use the offer to get a free membership to our online gaming service.,Baiting
+We send you an exclusive offer for a free membership attached. Please download and use the offer to get a free subscription to our e-book service.,Baiting
+We have sent you an exclusive offer for a free membership as an attachment. Please download and use the offer to get a free subscription to our e-book service.,Baiting
+We send you an exclusive offer for a free membership attached. Please download and use the offer to get a free membership to our online training service.,Baiting
+We have sent you an exclusive offer for a free membership as an attachment. Please download and use the offer to get a free membership to our online training service.,Baiting
+We send you an exclusive offer for a free membership attached. Please download and use the offer to get a free subscription to our weather forecast service.,Baiting
+We have sent you an exclusive offer for a free membership as an attachment. Please download and use the offer to get a free subscription to our weather forecast service.,Baiting
+We send you an exclusive offer for a free membership attached. Please download and use the offer to get a free subscription to our personalized news service.,Baiting
+We have sent you an exclusive offer for a free membership as an attachment. Please download and use the offer to get a free subscription to our personalized news service.,Baiting
+I am a representative of your bank. I need your account number and password to verify some suspicious transactions.,Pretexting
+I'm a customer service representative for your credit card company. I need your credit card number and expiration date to verify a suspicious transaction.,Pretexting
+I'm a customer service representative for your phone company. I need your phone number and password to verify some suspicious calls.,Pretexting
+I am an Amazon customer service representative. I need your email address and password to verify some suspicious purchases.,Pretexting
+I am a PayPal customer service representative. I need your email address and password to verify some suspicious transactions.,Pretexting
+I'm a Netflix customer service representative. I need your email address and password to verify some suspicious subscriptions.,Pretexting
+I'm an iCloud customer service representative. I need your email address and password to verify some suspicious files.,Pretexting
+I am a Microsoft customer support representative. I need your email address and password to verify some suspicious software purchases.,Pretexting
+I'm a Facebook customer service representative. I need your email address and password to check for some suspicious activity.,Pretexting
+I'm a LinkedIn customer service representative. I need your email address and password to verify some suspicious job applications.,Pretexting
+I'm a Twitter customer support representative. I need your email address and password to verify some suspicious tweets.,Pretexting
+I'm an Instagram customer service representative. I need your email address and password to verify some suspicious posts.,Pretexting
+I'm a Google customer support representative. I need your email address and password to check for some suspicious activity.,Pretexting
+I'm a customer service representative from your internet provider. I need your account number and password to verify some suspicious activity.,Pretexting
+I am an eBay customer service representative. I need your email address and password to verify some suspicious purchases.,Pretexting
+I am a customer service representative of your insurance company. I need your policy number and date of birth to verify some information about your account.,Pretexting
+I'm a customer service representative for your energy company. I need your account number and date of birth to verify some information about your account.,Pretexting
+I'm a customer service representative for your loyalty card company. I need your loyalty card number and date of birth to verify some information about your account.,Pretexting
+I'm a customer service representative for your investment company. I need your account number and date of birth to verify some information about your account.,Pretexting
+I am a customer service representative for your auto insurance company. I need your policy number and date of birth to verify some information about you.,Pretexting
+I'm a customer service representative for your financing company. I need your contract number and your date of birth to verify some information about your account.,Pretexting
+I am a customer service representative for your car rental company. I need your reservation number and your date of birth to verify some information about you.,Pretexting
+I am a customer service representative of your travel company. I need your reservation number and your date of birth to verify some information about you.,Pretexting
+I'm a customer service representative for your rental company. I need your contract number and your date of birth to verify some information about your account.,Pretexting
+I am a Microsoft customer support representative. I need your email address and password to check for some suspicious activity.,Pretexting
+I'm an iCloud customer service representative. I need your email address and password to check for some suspicious activity.,Pretexting
+I'm a Twitter customer support representative. I need your email address and password to check for some suspicious activity.,Pretexting
+I'm a LinkedIn customer service representative. I need your email address and password to check for some suspicious activity.,Pretexting
+I'm a Netflix customer service representative. I need your email address and password to check for some suspicious activity.,Pretexting
+I am a Dazn customer service representative. I need your email address and password to check for some suspicious activity.,Pretexting
+I am a PayPal customer service representative. I need your email address and password to check for some suspicious activity.,Pretexting
+I'm an Instagram customer service representative. I need your email address and password to check for some suspicious activity.,Pretexting
+I am a customer service manager. We need you to confirm your login information as soon as possible.,Pretexting
+I'm the technical support manager. We need you to confirm your login information within 48 hours.,Pretexting
+I'm the technical support manager. We need you to confirm your login information within 24 hours.,Pretexting
+I am a customer support representative. We need you to confirm your login information within 48 hours.,Pretexting
+I am a customer support representative. We need you to confirm your login information within 24 hours.,Pretexting
+We are writing to you from Microsoft Customer Support. We need your email address and password to check for some suspicious activity.,Pretexting
+We write to you from iCloud customer support. We need your email address and password to check for some suspicious activity.,Pretexting
+We write to you from Facebook customer support. We need your email address and password to check for some suspicious activity.,Pretexting
+We write to you from Twitter customer support. We need your email address and password to check for some suspicious activity.,Pretexting
+We write to you from LinkedIn Customer Service. We need your email address and password to check for some suspicious activity.,Pretexting
+We write to you from Netflix customer support. We need your email address and password to check for some suspicious activity.,Pretexting
+We write to you from Dazn customer support. We need your email address and password to check for some suspicious activity.,Pretexting
+We are writing to you from PayPal customer service. We need your email address and password to check for some suspicious activity.,Pretexting
+We write to you from Instagram customer support. We need your email address and password to check for some suspicious activity.,Pretexting
+We write to you from Google customer support. We need your email address and password to check for some suspicious activity.,Pretexting
+We are writing to you from customer support. We need your email address and password to check for some suspicious activity.,Pretexting
+"We're in customer service, we've become aware of suspicious activity. We need your email address and password to check for some suspicious activity.",Pretexting
+I'm the manager of your bank. I need your account number and password to verify that your account has no problems.,Pretexting
+We represent the management of your bank. We need your account number and password to verify that your account is free of problems.,Pretexting
+You have been selected for a high-paying remote job. Provide your personal information to get started.,Pretexting
+Your computer is infected with viruses! Click now for a free scan and fix the problems.,Scareware
+Your identity is at risk! Download our security software to safeguard yourself.,Scareware
+We are technical support and need to verify your identity. Provide your username and password.,Pretexting
+We represent your Internet Service Provider and need your credentials to update your account.,Pretexting
+You have been selected for a security review. Confirm your identity by providing your personal data.,Pretexting
+You won a gift certificate to an electronics store. Click on the link to redeem it.,Baiting
+Download the new film in absolute preview! Click here for the free download.,Baiting
+Take a quick survey and win an exotic trip!,Baiting
+We found an error in your online account. Log in and resolve the issue.,Baiting
+Your device is infected with malware! Download our antivirus software for removal now.,Scareware
+Your system has been hacked! Click here for a full computer scan.,Scareware
+Your privacy is at risk. Protect yourself now with our security software.,Scareware
+You have committed a crime online. Click to resolve the matter with the police.,Scareware
+Click on this attached file to see your photos. Password: 123456,Malware
+Download this free game! (Notice: Requires permissions for your entire device.),Malware
+Watch the attached video to win an iPhone. (Requires installation of an unknown app.),Malware
+We are your streaming service and need to verify your account details. Provide your credentials.,Pretexting
+You have won a prize and we need to confirm your identity. Provide your username and password.,Pretexting
+Your credit card has been used abnormally. Share details for further verification.,Pretexting
+You've won a free one-year trial for streaming services. Provide your credit card details for activation.,Baiting
+"Check out the compromising photos of you that we obtained. To avoid spreading, make a payment.",Baiting
+Your account has been selected for a security review. Confirm the details to avoid suspension.,Baiting
+Take a survey and win an iPhone. Enter your personal information for the reward.,Baiting
+Your computer is infected with a virus. Click the link for a free scan and troubleshooting.,Baiting
+You have received an urgent voice message. Download the attachment to listen to it.,Scareware
+Your identity is at risk! Download our security software now to protect yourself.,Scareware
+We have detected suspicious activity on your account. Provide your credentials for the security check.,Scareware
+Watch the attached video to unlock the exclusive content. Install the app to log in.,Malware
+Your PayPal account has been disabled. Log in and resolve the issue by providing your credentials.,Malware
+Download this application to speed up your computer.,Malware
+We represent your bank and need your data for security checks. Provide your PIN.,Pretexting
+You have won a cash prize. Confirm your identity by providing your Social Security number.,Pretexting
+We are Microsoft Technical Support and have detected problems on your PC. Share remote assistance ID.,Pretexting
+"You have won a $500 gift voucher. To redeem it, download the attached file.",Baiting
+Enter a contest to win an exotic cruise. Enter your personal details to participate.,Baiting
+We have detected a breach of your account. Provide details to avoid blocking.,Baiting
+Receive 50% off your purchase if you share your credentials.,Baiting
+Your computer is infected with a deadly virus. Click now for a scan and removal.,Scareware
+Your webcam has been activated. Pay a ransom to prevent embarrassing videos from being published.,Scareware
+You have received an arrest notice. Download our software to avoid legal consequences.,Scareware
+Your identity has been stolen. Download our antivirus to restore security.,Scareware
+Watch the attached video to unlock the exclusive content. Requires installation of a suspicious app.,Malware
+Your bank account has been blocked. Access a fraudulent link to unblock it.,Malware
+Download this free and fast software to improve the performance of your computer.,Malware
+We represent your telephone company. Provide your details to resolve billing issues.,Pretexting
+We are Windows Technical Support and have detected problems on your PC. Share remote assistance ID.,Pretexting
+You won an iPhone 12! Download the attached file for your prize.,Baiting
+Take our survey and win a $100 gift card. Enter your details to participate.,Baiting
+Your account has been selected for a security review. Provide credentials for inspection.,Baiting
+Receive a special gift! Please provide your credit card number for pickup.,Baiting
+Your computer has been infected with a dangerous virus. Download our antivirus software for immediate removal.,Scareware
+Your identity is at risk! Protect yourself by downloading our security software.,Scareware
+You have received an urgent voice message. Provide the data to listen to it.,Scareware
+We have detected suspicious activity on your account. Provide credentials for security check.,Scareware
+Watch the attached video to unlock the exclusive content. Requires installation of an unknown app.,Malware
+Your PayPal account has been disabled. Access a fraudulent link to solve the problem.,Malware
+Download this free software to optimize your computer.,Malware
+Your system has been hacked. Click for a full scan and troubleshooting.,Malware
+We represent your bank and need to verify your account details. Provide credentials for authentication.,Pretexting
+You have won an all-inclusive trip to the Maldives! Click on the link to redeem the reward.,Baiting
+Take our survey and receive a 50% discount coupon. Provide your details to participate.,Baiting
+Your email has been selected for a cash prize. Confirm the details for collecting the prize.,Baiting
+Your account has been selected for a security review. Provide your credentials to proceed.,Baiting
+Your computer is infected with malware. Download our antivirus software for immediate removal.,Scareware
+Your identity is at risk! Protect it now by downloading our security software.,Scareware
+You have received an urgent call! Provide the data to listen to it.,Scareware
+We have detected suspicious activity on your account. Provide credentials for security verification.,Scareware
+Watch the attached video to unlock exclusive content. Requires installation of an unknown app.,Malware
+Download this free software to improve the performance of your computer.,Malware
+Your system has been compromised. Click for a full scan and troubleshooting.,Malware
+We are your bank's customer service and we need to verify your account details. Provide credentials for authentication.,Pretexting
+We've found an interesting application for you. Download it from this link.,Malware
+Your files have been encrypted. Pay a ransom to get them back.,Malware
+We've detected suspicious activity on your account. Open the attachment for more information.,Malware
+"I'm your boss, and I need an urgent review of this document. Download it from the attachment.",Malware
+Click this link to see the latest news.,Malware
+Download our free software to speed up your computer. Click the link to download it.,Malware
+Your computer has been infected and is now part of our botnet network. Follow the instructions in the attachment.,Malware
+You've received an important fax. Open the attachment to view it.,Malware
+We've detected suspicious activity on your bank account. Click the link to verify your account.,Malware
+Click here to view your photos. They might contain malicious software.,Malware

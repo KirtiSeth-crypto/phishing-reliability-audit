@@ -1,0 +1,262 @@
+text,label,y
+"You have (1) package waiting, ready for delivery. Use the code to track and receive your package.",Phishing,1
+We were unable to deliver your package as there was no one to sign the delivery receipt. Click here to check out.,Phishing,1
+We are here to inform you that we need address confirmation to resend the package. Check here.,Phishing,1
+You have (1) message from us. Click below to open it.,Phishing,1
+You have (1) package awaiting delivery. Use your code to track and receive it. Schedule delivery.,Phishing,1
+You have (1) package awaiting delivery. Use your code to track and receive it. Schedule your delivery and sign up for our calendar notifications to prevent this from happening again!,Phishing,1
+Your Netflix account has been used to share your subscription without permission. Click here to verify your account and reset it.,Phishing,1
+Your Netflix account has been used to share your subscription in an unauthorized way. Click here to verify your account and reset it.,Phishing,1
+Your iCloud account has been used to store illegal files. Click here to verify your account and reset it.,Phishing,1
+Your Microsoft account has been used to buy software illegally. Click here to verify your account and reset it.,Phishing,1
+Your Facebook account has been used to post offensive content. Click here to verify your account and reset it.,Phishing,1
+Your LinkedIn account has been used to submit fraudulent job applications. Click here to verify your account and reset it.,Phishing,1
+Your Twitter account has been used to spread fake news. Click here to verify your account and reset it.,Phishing,1
+Your Instagram account has been used to post inappropriate content. Click here to verify your account and reset it.,Phishing,1
+Your Google Account has been used to send Phishing messages. Click here to verify your account and reset it.,Phishing,1
+Your eBay account has been used to make fraudulent purchases. Click here to verify your account and reset it.,Phishing,1
+Your email account has been used to send Phishing messages. Click here to verify your account and reset it.,Phishing,1
+Your social media account has been used to spread false information. Click here to verify your account and reset it.,Phishing,1
+Your PayPal account has been used to make unauthorized transactions. Click here to verify your account and reset it.,Phishing,1
+Your Amazon account has been used to purchase counterfeit products. Click here to verify your account and reset it.,Phishing,1
+Your Amazon account has been used to make fraudulent purchases. Click here to verify your account and reset it.,Phishing,1
+Your bank account has been suspended due to suspicious activity. Click here to verify your account and reset it.,Phishing,1
+Your email account has been compromised. Click here to reset your password.,Phishing,1
+Your social media account has been hacked. Click here to change your password.,Phishing,1
+Your PayPal account has been suspended. Click here to verify your account.,Phishing,1
+Your Amazon account has been used to make an unauthorized purchase. Click here to cancel your order and protect your account.,Phishing,1
+Your Netflix account has been used to watch unauthorized content. Click here to verify your account and reset it.,Phishing,1
+Your iCloud account has been hacked. Click here to change your password and restore the security of your account.,Phishing,1
+Your Microsoft account has been suspended due to suspicious activity. Click here to verify your account and reset it.,Phishing,1
+Your Facebook account has been compromised. Click here to reset your password.,Phishing,1
+Your LinkedIn account has been hacked. Click here to change your password.,Phishing,1
+Your Twitter account has been used to send unauthorized messages. Click here to verify your account and reset it.,Phishing,1
+Your Instagram account has been used to post unauthorized content. Click here to verify your account and reset it.,Phishing,1
+Your Google Account has been suspended due to suspicious activity. Click here to verify your account and reset it.,Phishing,1
+Your eBay account has been compromised. Click here to reset your password.,Phishing,1
+Your email account has been used to send spam. Click here to verify your account and reset it.,Phishing,1
+Your social media account has been used to spread fake news. Click here to verify your account and reset it.,Phishing,1
+Your Microsoft account has been used to download software illegally. Click here to verify your account and reset it.,Phishing,1
+Your Facebook account has been used to spread fake news. Click here to verify your account and reset it.,Phishing,1
+Your Microsoft account has been compromised. Click here to reset your password.,Phishing,1
+Your iCloud account has been compromised. Click here to reset your password.,Phishing,1
+Your Twitter account has been compromised. Click here to reset your password.,Phishing,1
+Your LinkedIn account has been compromised. Click here to reset your password.,Phishing,1
+Your Netflix account has been compromised. Click here to reset your password.,Phishing,1
+Your Dazn account has been compromised. Click here to reset your password.,Phishing,1
+Your PayPal account has been compromised. Click here to reset your password.,Phishing,1
+Your Instagram account has been compromised. Click here to reset your password.,Phishing,1
+Your Google Account has been compromised. Click here to reset your password.,Phishing,1
+Your Microsoft account has been hacked. Click here to change your password.,Phishing,1
+Your iCloud account has been hacked. Click here to change your password.,Phishing,1
+Your Facebook account has been hacked. Click here to change your password.,Phishing,1
+Your Twitter account has been hacked. Click here to change your password.,Phishing,1
+Your Netflix account has been hacked. Click here to change your password.,Phishing,1
+Your Dazn account has been hacked. Click here to change your password.,Phishing,1
+Your PayPal account has been hacked. Click here to change your password.,Phishing,1
+Your Instagram account has been hacked. Click here to change your password.,Phishing,1
+Your Google account has been hacked. Click here to change your password.,Phishing,1
+Your postal account has been suspended due to suspicious activity. Click here to verify your account and reset it.,Phishing,1
+"I'm sorry that happened, I realize we weren't good enough at time management. We wish you the best for your future.",NOT-Malicious General Class,0
+"Sorry, I'm on vacation these days and have limited connectivity. I was hoping to be in an area with a decent connection for a call but sadly I only just got the network now. I know you wanted to speed up the process, sorry I can't do it today. We can try from tomorrow onwards. I'm waiting. Thank you.",NOT-Malicious General Class,0
+Sorry I was on the road consecutively for several weeks and was unable to talk to HR colleagues. I'll call you tomorrow. A warm greeting.,NOT-Malicious General Class,0
+OK thank you. We'll see you towards the end of next week. Good evening.,NOT-Malicious General Class,0
+"How are you? I'm fine. Here things are going great. You, how are things going? Novelty? A big hug. I look forward to hearing from you.",NOT-Malicious General Class,0
+"I hope all is well. It's been a while since we've heard from each other, I'd like to know how you're doing and if there's been any interesting developments or events in your life recently. Sometimes it's nice to share news and updates with friends. If you have some free time, we can also arrange a call or virtual meeting for a more in-depth chat. I wish you a wonderful day! Best regards.",NOT-Malicious General Class,0
+"We just spoke on the phone. I'll leave you my contact details and ask you to send me your CV, possibly in Word format. Thank you for the time you gave me. Good day.",NOT-Malicious General Class,0
+"Following up on the previous correspondence, I thank you for the release received, however I would like to point out that the same is incomplete. Please send me a complete release of the information as well as the proof of payment of the ordinary condominium fees. In thanking you for your availability, I cordially greet you.",NOT-Malicious General Class,0
+"I rewrote the letter to you. It has to fit on a page. It must tell what may be of interest to those who read it for a possible meeting, which is the first difficulty to overcome. Avoid the remote pasts as much as you can. From the CV, remove the photo and address of residence, do not pass on unnecessary personal information. In the Curriculum Vitae maybe put an initials rather than the signature. Start reading databases administration material on the net e.g. postgres, mysql or maria db etc to get a feel for them and say you used them. A smattering of ML. Greetings.",NOT-Malicious General Class,0
+"I solicited those for cleaning the air conditioner, I hope they call you during the week. I remind you not to pay them anything, for this year I will pay for the cleaning in full, anyway I would have done it between July and September with or without tenants. HI.",NOT-Malicious General Class,0
+Just got back from vacation. I will read the first draft of the thesis in the next few days. I will be in the department from September 3rd (morning). Best regards.,NOT-Malicious General Class,0
+"When you read this message, you will have already passed the exam (I hope with an excellent grade). This, for me, is a hot hospital afternoon but above all worried about the exam you have to take, waiting for your release phone call, I sat in front of this PC to write you a few words of comfort. Be strong and courageous and face all problems always thinking that there is always a solution. Hello, a hug.",NOT-Malicious General Class,0
+"All right, that seems reasonable to me. Can we still meet briefly today or in the next few days to discuss how to proceed? Best regards.",NOT-Malicious General Class,0
+This is to request an appointment for the specialist visit. I await your kind reply. Best regards.,NOT-Malicious General Class,0
+This is to request a quote for the visit in question. Best regards.,NOT-Malicious General Class,0
+"How is it going? I often think of the fun times and laughter we shared and hope we can plan a meeting soon to make up for this lack of time spent together. What do you say? In the meantime, don't hesitate to let me know how I can help you or if you need anything. We've been friends for so long that I want to make sure you know how much you care about me. A greeting.",NOT-Malicious General Class,0
+"I often think of the fun times and laughter we shared and hope we can plan a meeting soon to make up for this lack of time spent together. What do you say? In the meantime, don't hesitate to let me know how I can help you or if you need anything. We've been friends for so long that I want to make sure you know how much you care about me. A warm greeting.",NOT-Malicious General Class,0
+This is to inform you that the appointment has been postponed. I will send you the details for the new appointment soon. Best regards. See you soon.,NOT-Malicious General Class,0
+I wanted to know how the trip went. Everything OK? Have you had any mistakes? I await your kind reply. Best regards.,NOT-Malicious General Class,0
+I wanted to know how the overnight stay went. Everything OK? Have you had any mistakes? I await your kind reply. Best regards.,NOT-Malicious General Class,0
+I wanted to know if the trip had been to your liking. Everything OK? Have you had any mistakes? I await your kind reply. Best regards.,NOT-Malicious General Class,0
+I wanted to know if the overnight stay had been to your liking. Everything OK? Have you had any mistakes? I await your kind reply. Best regards.,NOT-Malicious General Class,0
+Unfortunately it is not possible today. Can we hear from you in the next few days? I await reply. Greetings.,NOT-Malicious General Class,0
+Unfortunately this evening is not possible. Can we hear from you in the next few days? I await reply. Greetings.,NOT-Malicious General Class,0
+Unfortunately it is not possible tomorrow. Can we hear from you in the next few days? I await reply. Greetings.,NOT-Malicious General Class,0
+Unfortunately it won't be possible tomorrow. Can we hear from you in the next few days? I await reply. Greetings.,NOT-Malicious General Class,0
+I'm sorry but unfortunately next week I'm afraid it won't be possible. Can we hear from you in the next few days? I await reply. Greetings.,NOT-Malicious General Class,0
+This week it is not possible. Can we hear from you next week? I await reply. A greeting.,NOT-Malicious General Class,0
+"I'm sorry, but we should postpone. I'll update it as soon as possible. Best regards.",NOT-Malicious General Class,0
+Could you give me feedback on the outcome of the meeting? Thank you. Greetings.,NOT-Malicious General Class,0
+"How are you? I hope you can read this email as soon as possible. Remember the travel talk? Just to be certain, I wanted to ask if you had anything in mind. Let me know. A thousand thanks. HI.",NOT-Malicious General Class,0
+Then you never let me know anything again. I hope all is well. Let me know. I await your news. A hug. A greeting.,NOT-Malicious General Class,0
+Then you never let me know anything again. I hope he hasn't changed his mind. Let me know. I await yours. A greeting.,NOT-Malicious General Class,0
+Is the news you gave me yesterday confirmed? Let me know. Greetings. See you soon.,NOT-Malicious General Class,0
+Could you give me confirmation of the appointment?,NOT-Malicious General Class,0
+I wanted to know if the appointment is confirmed. Best regards.,NOT-Malicious General Class,0
+I am writing to find out if there was any news on the appointment scheduled last week. Thank you. Greetings.,NOT-Malicious General Class,0
+I am writing to you regarding the scheduled meeting. Unfortunately I won't be able to be there for personal reasons. I'll write to you when I have news. Excuse me. Greetings.,NOT-Malicious General Class,0
+I am writing to inquire about the appointment scheduled last week. Thank you. Greetings.,NOT-Malicious General Class,0
+This is to let you know that your appointment has been confirmed. Best regards. See you soon.,NOT-Malicious General Class,0
+The appointment is confirmed. See you soon. Best regards.,NOT-Malicious General Class,0
+HI. A greeting.,NOT-Malicious General Class,0
+HI. A hug.,NOT-Malicious General Class,0
+I am writing to inquire about the appointment fixed last week. Thank you. Greetings.,NOT-Malicious General Class,0
+I would like to know about the appointment scheduled in the recent past. Thank you. Greetings.,NOT-Malicious General Class,0
+Could you give me feedback on the results of the tests carried out this morning? Thank you. Greetings.,NOT-Malicious General Class,0
+Could you give me feedback on the results of the exams carried out last week? Thank you. I wait for a feedback. Greetings.,NOT-Malicious General Class,0
+I would like feedback on the results of the exams carried out last week? Thank you. I wait for a feedback. Greetings.,NOT-Malicious General Class,0
+May I know the result of the exams carried out at your facility? Greetings.,NOT-Malicious General Class,0
+Have you had any news? Thank you.,NOT-Malicious General Class,0
+You have news? Thank you.,NOT-Malicious General Class,0
+Can you tell me if there's any news?,NOT-Malicious General Class,0
+"I wanted to update you on the holiday we had planned, we decided to go to a restaurant on the last night instead of a club. Is it good for you?",NOT-Malicious General Class,0
+"Regarding the company dinner, in which restaurant do we have to book? Let us know soon.",NOT-Malicious General Class,0
+"I wanted to tell you about that time at the stadium, it was an exceptional experience, even if Roma lost.",NOT-Malicious General Class,0
+"I wanted to update you on the latest news, you know I bought the A.S. Rome? The last one, the adidas one with the Gratton turtleneck, is truly beautiful.",NOT-Malicious General Class,0
+"As for the invitation to the stadium, you know, I don't feel like going to watch the Juventus game, I hate it, I really can't tolerate it. Do you mind if we go to the cinema?",NOT-Malicious General Class,0
+"But did you know that in the end the eggplant parmigiana turned out very good. Thank you so much for the recipe, we were mouthwatering.",NOT-Malicious General Class,0
+"Yes, I love pizza, but couldn't we, for example, go and eat a seafood risotto? Update me. Greetings.",NOT-Malicious General Class,0
+"As for dinner with our group, we could eat a pizza, I'd choose a nice marinara. I await news.",NOT-Malicious General Class,0
+"Yes, I did the visit, it went well. Thank you. A greeting.",NOT-Malicious General Class,0
+"But of course, you shouldn't have bothered. But thanks a lot.",NOT-Malicious General Class,0
+How much is that beautiful shirt?,NOT-Malicious General Class,0
+"I would like to know the cost for a two night stay, for a double room. Thank you.",NOT-Malicious General Class,0
+I am writing to have news regarding the exam carried out two weeks ago. I await your kind reply. Greetings.,NOT-Malicious General Class,0
+This letter is for news regarding the exam carried out a month ago. I await reply. Greetings.,NOT-Malicious General Class,0
+This is for information on the total cost of the operation. I await reply. Greetings. Thank you.,NOT-Malicious General Class,0
+"We would be five, but other people could be added. I'll let you know if we have any news. See you again. Greetings.",NOT-Malicious General Class,0
+"I'm so sorry, but we can't postpone. Best regards.",NOT-Malicious General Class,0
+"I have never doubted your sincerity, my skepticism stems from a personal need. Best regards.",NOT-Malicious General Class,0
+I don't doubt your professionalism but I didn't like what was reserved for us at all. Best regards.,NOT-Malicious General Class,0
+"Of course he could warn earlier that he would not come! Too bad, we would have had a lot of fun. Cordially.",NOT-Malicious General Class,0
+"If he had warned us, we would have had time to fix it. Greetings.",NOT-Malicious General Class,0
+"It's not about resentment, it's just that I really wanted your presence.",NOT-Malicious General Class,0
+"We don't have any news yet, do we? Of course, this outcome is just waiting.",NOT-Malicious General Class,0
+But isn't it possible that the first useful day is really in three months? And what do I do in the meantime?,NOT-Malicious General Class,0
+"Sorry, you should have booked earlier. At the moment there is no availability. Cordially.",NOT-Malicious General Class,0
+"I'm sorry, you should have thought of this sooner, it's all decided by now. Greetings.",NOT-Malicious General Class,0
+But you can't wait that long. I will write you a negative review. I am sorry.,NOT-Malicious General Class,0
+"At most, five of us could come to dinner, but that doesn't mean that my cousin can't join too. We will let you know as soon as possible. See you soon.",NOT-Malicious General Class,0
+"Actually it was just like you said, I'm sorry I didn't want to believe you. All my fault. Excuse me. A big kiss.",NOT-Malicious General Class,0
+"I am making this contact to you in respect of US$60,000,000.00 (Sixty Million United State Dollars), which I inherited, from my latefather. This money was accumulated from royalties paid to my father as compensation by the oil firms located in our area as a result of oil presence on our land, which hamper agriculture, which is our major source oflivelihood. Unfortunately my father died from protracted diabetes.But before his death he called my attention and informed me that he lodged some funds on a two boxes with a security firm with an open beneficiary status.",Phishing,1
+"It is with a heart full of hope that I write to seek your help in respect of the context below. I am the former first lady of the former Military Head whose sudden death occurred on 8th of June 1998 as a result of cardiac arrest (heart attack) while on the seat of power. I have no doubt about your capability and good-will to assist me in receiving into your custody (for safety) the sum of US$25 Million willed and deposited in my favour by my late husband in a security and deposit company. Though my contact to you for this assistance is not anchored on any personal ecommendation, I pray your understanding, good will and sincere assistance to respond to this message with honest intensions and concern. This money is currently deposited here with a security company as miscellaneous awaiting collection and according to the agreement entered into at the time of deposit between my late husband and the Security Company at the time of deposit	 the collection centre is in . As it is legally required, the administration of my late husband's properties is under the authority of the family's lawyer.",Phishing,1
+"I was delegated as a matter of trust by my colleagues on the panel to look for a foreign partner into whose account the sum of 31,000,000.00 â‚¬ (thirty-one million euro) is paid. They will be credited by telegraphic transfer. So we are writing this letter.",Phishing,1
+"I'm the personal lawyer, who used to work. After these numerous unsuccessful attempts, I decided to trace his surname on the Internet, to locate some members of his family and therefore I contacted you. I contacted him to help me repatriate the money and property left behind by my client before they are confiscated or declared useless by the bank where these huge deposits were stored, in particular, the deceased had an account valued at approximately US$14.7 million of dollars. The bank has ordered me to hand over the next of kin or confiscate the account within the next ten official working days. All I need is your honest cooperation to enable us to complete this deal. I guarantee that this will be done under a legitimate agreement that will protect you from any violation of the law. Contact me via my private email address or call me at.",Phishing,1
+"My brother and I are refugees. The total amount of money you could collect is $28,300,000, US dollars. I am looking for your help because my father stated that his foreign partner will be allowed to collect the money. To this end, I ask you to make the beneficiary in your name as a foreign partner. For your help, I am ready to give you 10% of the total amount. Please contact me at email address.",Phishing,1
+"I am the lawyer, my client, his wife and their three children were involved in a car accident. Unfortunately, all occupants of the vehicle lost their lives. I have since made several requests to your embassy to locate the next of kin of my clients, this also proved unsuccessful. After these numerous unsuccessful attempts, I decided to trace his surname on the Internet, to locate some members of his family and therefore I contacted you. I contacted him to help me repatriate the money and property left behind by my client before they are confiscated or declared useless by the bank where these huge deposits, amounting to â‚¬14.7 million, were held. Contact me via my private email address to allow us to discuss further or call me on.",Phishing,1
+"BELOVED, PLEASE CONSIDER THIS MAIL AS VERY IMPORTANT AND URGENT. I AM MR. , THE ELDEST SON OF FORMER PRESIDENT OF - PRESIDENT. MY FATHER IS NOW IN , FACING TRIALS WITH THE UNITED NATIONS COURT SITTING THERE. BEFORE HE WAS FORCED TO FACE HIS TRIAL IN, HE HANDED ME THE SUM OF US$10M (TEN MILLION UNITED STATES DOLLARS) CASH FOR SAFE KEEPING BECAUSE HE ALREADY KNEW THAT GOVERNMENT AND THE UNITED NATIONS ARE AFTER HIM. HE ADVISED THAT I SHOULD USE THIS MONEY WISELY FOR INVESTMENT BECAUSE HE IS AWARE THAT HE MIGHT BE JAILED. I AM NOW INTO HIDING IN WITH THIS MONEY BUT MY PROBLEM RIGHT NOW IS THAT I DON'T WANT THE AUTHORITIES HERE TO KNOW ABOUT THIS MONEY OR MY WHEREABOUT FOR SECURITY REASONS. I WANT YOU TO ASSIST ME MOVE THIS MONEY OUT AND INVEST IT IN YOUR COUNTRY. I WILL USE FAKE IDENTITY TO MOVE OUT OF BUT I WANT YOU TO ASSIST ME IN RECEIVING THIS MONEY SO THAT WE CAN INVEST IT TOGETHER IN YOUR COUNTRY HENCE I DON'T WANT TO LOSE THE MONEY HERE. THE MONEY IS NOW DEPOSITED IN A SECURITY COMPANY UNDER THE DISGUISE OF FAMILY TREASURY TO AVOID THE MANAGEMENT TAMPERING WITH IT. PLEASE LET ME KNOW IF YOU CAN ASSIST ME INVEST THE MONEY IN YOUR COUNTRY AND EVERYTHING WILL BE UNDER YOUR NAME TO AVOID THE GOVERNMENT KNOWING THAT I AM THE OWNER OF THIS MONEY AND THE INVESTMENT. EVERYTHING SHOULD BE BASED ON TRUST AND YOU MUST NOT LEAK THIS INFORMATION TO ANYBODY TO AVOID THE AUTHORITIES ARRESTING ME OR CONFISCATING THE MONEY HERE. WE WILL DISCUSS FACE TO FACE ABOUT YOUR COMPENSATION FOR ASSISTING ME OR WE CAN GO INTO BUSINESS PARTNERSHIP TOGETHER. I AM WAITING FOR YOUR URGENT REPLY AND YOU CAN CALL ME ON MY PRIVATE NUMBER: . PLS DO NOT RELEASE MY PHONE NUMBER OR MY IDENTITY TO ANYBODY FOR MY SAFETY HERE. AWAITING YOUR URGENT COOPERATION. REGARDS.",Phishing,1
+I know this mail may be a surprise to you cause we have not mait before. But have Sir what i am going to shear  here with you is not a child game neither i am trying to dub you and i will only want you to beleive this purpose cause it min not come again. What we have here is a consignment that contain ( 20.00000Million DL) tweenty Million of dollars. This Money is uncleared because the owner of the Money died some years ago. and belong to one . And the only surviving son and I have been looking forward to clime back this Money and there is no way. But a condition and that can only be done by a well know person who have a company and we beleive that is you that is why this information was directed to you Sir .This Money can not be claimed by Me or any bady neither the family becuase of the problem they are going through they are after the son becuase they have find out that he is going to get back all that belongs to him but without this Money. I beleive you understand Me. This is why this purpose was send to you. Sir why i said you should call for this Money is to stand as a business partner of this late . The son have said that who ever stand on this purpose  to bring at this Money. He will pay the what ever the charge is. And this surviving son is only years of age. And I do know that through your support we can carry on we this transaction. So Sir before we go further i will want you to know that i am not asking you to send me Money to bring out this consignment till you know more about this transaction and this purpose will need you Attention there In. Till then you can only contact the people in charge of this Money with this contact.So hope to hear from you soon as porsible Sir. You can only contact this people through mail first before their phone contact. Till then thanks you and god bless.,Phishing,1
+"I received your email address from my sister, I decided to contact you, I am part of the bank staff, within the department. I need your help to make a transaction, and appear as a beneficiary of the funds. Let me know if you can help me and I will give you full details of the deal. You can reach me at the following email address.",Phishing,1
+"The University is sharing funds for all students during this pandemic, please update your financial aid status to claim yours. Login For instructions, Accepting Your Financial Aid. Regards, Assistant Professor University",Phishing,1
+"Good Morning, I apologize for the late send, but we understand how challenging these past several weeks have been to assist students who are experiencing financial hardships resulting from the global pandemic. Are you interested in the on-going unemployment benefits for all undergraduates? Dr. Amy Marie Hanks is looking for competent students like yourself to work with her while she attends to victims. Are you able to work telecommute and you will only be working an hour a day, three times a week for $500 weekly. Send Yes I am interested to this Email. for further proceedings and how to apply. Career Center Thanks, Stay Safe & Sanitized.",Phishing,1
+"You were referred with some other students for the weekly benefits. students were chosen based on some criteria and information gotten from the school. A student will be given 850$ each, all chosen students are to send text to the fund officer  for further clarification and collection.",Phishing,1
+Please see the attached invoices and remit payment according to the terms listed at the bottom of the invoice. If you have any questions please let us know.,Phishing,1
+"I'm in a meeting right now and that's why I'm contacting you through email. I should have called you, but phone call is not allowed during the meeting. I don't know when the meeting will be rounding up, I want you to help me out on something very important right away.",Phishing,1
+Your credit card has been blocked. Provide details to unlock it.,Phishing,1
+Win an iPhone X for free! Confirm your personal details.,Phishing,1
+We require your confirmation to access your bank account.,Phishing,1
+You have won a luxury trip! Enter your details to collect your prize.,Phishing,1
+Your PayPal account has been suspended. Click to unlock it.,Phishing,1
+Confirm your identity to avoid termination of your account.,Phishing,1
+"You've won a $1,000 Amazon gift card! Click here to redeem it.",Phishing,1
+Your bank account has been hacked. Click here to restore it immediately.,Phishing,1
+Your email has been selected for a mandatory update. Confirm your details to continue using the service.,Phishing,1
+You have won a special prize! Enter your details to collect your prize.,Phishing,1
+Your session has expired. Please log in again to avoid termination of your account.,Phishing,1
+There is a problem with your credit card. Provide details to resolve it.,Phishing,1
+Your PayPal account has been blocked. Log in and provide your unlock details.,Phishing,1
+Confirm your Gmail password by clicking this link.,Phishing,1
+Your bank account has been hacked. Click here to resolve the issue.,Phishing,1
+Your email has been selected for a special prize. Confirm your personal details to collect your prize.,Phishing,1
+We are Microsoft technical support and your computer is infected. Share your remote assistance ID.,Phishing,1
+"I just returned from a short beach holiday. The weather was fantastic, and I spent most of my time relaxing on the beach.",NOT-Malicious General Class,0
+I saw that new movie that came out last week. I have to say it was really exciting. I suggest you to see it.,NOT-Malicious General Class,0
+My next project is progressing well. I hope to be able to finish it by the end of the week.,NOT-Malicious General Class,0
+I'm planning a trip to the mountains for next month. It will be a great adventure!,NOT-Malicious General Class,0
+"We celebrated Marco's birthday last night. The party was fun, and we danced into the night.",NOT-Malicious General Class,0
+"I started reading a new book. The plot is really engaging, and I can't stop reading it.",NOT-Malicious General Class,0
+I'm looking for new restaurants to try in town. Do you have any suggestions?,NOT-Malicious General Class,0
+I finally learned how to cook authentic carbonara. It turned out really well!,NOT-Malicious General Class,0
+I visited the new contemporary art museum downtown. The works on display were really interesting.,NOT-Malicious General Class,0
+I'd like to go for a walk in the park this weekend. What do you say?,NOT-Malicious General Class,0
+I just tried a new pasta with pesto recipe. It has become one of my favourites.,NOT-Malicious General Class,0
+We went to a contemporary art exhibition last weekend. Some works were really strange!,NOT-Malicious General Class,0
+I signed up for a yoga class. It's amazing how relaxing it is.,NOT-Malicious General Class,0
+I took a long walk in the park yesterday. The fresh air and sunshine were perfect.,NOT-Malicious General Class,0
+We had a board game night at my house. It was a fun evening.,NOT-Malicious General Class,0
+I'm planning a trip to a European city. I have to decide what the best destination is.,NOT-Malicious General Class,0
+I saw a live concert last week. The band was fantastic live.,NOT-Malicious General Class,0
+I just read an interesting article on environmental sustainability. We should do more.,NOT-Malicious General Class,0
+I'm looking for a new TV series to watch. Do you have any recommendations?,NOT-Malicious General Class,0
+We went to the lake for a rowing boat trip. The landscape was breathtaking.,NOT-Malicious General Class,0
+"I decided to learn to play the guitar. It's a challenge, but I really enjoy it.",NOT-Malicious General Class,0
+I'm trying to eat healthier. Salads and smoothies have become an important part of my diet.,NOT-Malicious General Class,0
+We took a night walk under the stars the other day. The view of the sky was spectacular.,NOT-Malicious General Class,0
+I attended a photography workshop last month. I learned many new things.,NOT-Malicious General Class,0
+I'm planning a trip out of town for next weekend. I still have to decide on the destination.,NOT-Malicious General Class,0
+We celebrated Laura's birthday with a surprise dinner. She was really surprised!,NOT-Malicious General Class,0
+I signed up for a cooking class. Learning new recipes is fun.,NOT-Malicious General Class,0
+I visited a historical museum in the city center. The local history is fascinating.,NOT-Malicious General Class,0
+I decided to start jogging every morning. It helps me wake up more energetic.,NOT-Malicious General Class,0
+We took a bike trip in the national park. The nature was spectacular.,NOT-Malicious General Class,0
+We finally decided to take that road trip we've always dreamed of. We are planning to drive across the country and stop at all the interesting places along the way. It will be an unforgettable adventure!,NOT-Malicious General Class,0
+"I spent the weekend in the mountains with my family. We rented a lakeside house, and the sunsets were simply breathtaking. We swam, fished and cooked together. It was a wonderful moment.",NOT-Malicious General Class,0
+"I took a foreign language course and learned some basic Japanese phrases. It was fun, and now I'm trying to practice with native speakers online. I would like to visit Japan one day.",NOT-Malicious General Class,0
+"We went camping in the desert last month. The starry nights were spectacular, and the fire next to the tent made the experience even more special. Stories around the campfire are the best!",NOT-Malicious General Class,0
+"I started reading a new historical novel. The plot takes place in ancient Rome, and the description of the characters and places is so detailed that I feel like I'm there.",NOT-Malicious General Class,0
+"We had a Mexican themed dinner at my house. We made tacos, guacamole and margaritas. The friends were thrilled, and we danced salsa until late.",NOT-Malicious General Class,0
+"I went to a contemporary art exhibition with my sister last weekend. Some of the works on display were truly out of the ordinary, and we had fun trying to understand the meaning of each one.",NOT-Malicious General Class,0
+I'm working on a personal photography project documenting daily life in my city. I like to capture authentic moments and share stories through images.,NOT-Malicious General Class,0
+"We spent a day at a local organic farm. We picked fresh fruit and vegetables straight from the field, and it was amazing to see up close how our food grows.",NOT-Malicious General Class,0
+"I'm trying to improve my skill in French cooking. I started by making chocolate soufflÃ© and coq au vin. It's a challenge, but the result is delicious!",NOT-Malicious General Class,0
+I decided to volunteer at an animal shelter during my free time. It's rewarding to help animals in need and see their recovery stories.,NOT-Malicious General Class,0
+"We went to a masquerade party on Saturday night. I wore a superhero costume, and it was fun trying to guess who was behind the other disguises.",NOT-Malicious General Class,0
+I started taking an online course on landscape photography. I love capturing the beauty of nature and sharing photos with friends.,NOT-Malicious General Class,0
+"We took a trip to the countryside with a group of friends. We explored woodland trails, ate a picnic, and even had a mini Frisbee tournament.",NOT-Malicious General Class,0
+I signed up for a sailing course last summer. Now I can take control of a boat alone and sail independently. It's so relaxing!,NOT-Malicious General Class,0
+We celebrated our parents' anniversary with a surprise dinner at a fancy restaurant. They were enthusiastic and moved.,NOT-Malicious General Class,0
+I have finally completed my vinyl record collection. I love the art of the covers and the authentic sound of the records.,NOT-Malicious General Class,0
+I started a small garden on the balcony of my house. I grow aromatic herbs and some ornamental plants. It's amazing how satisfying it can be to watch plants grow.,NOT-Malicious General Class,0
+I attended a Thai cooking class. I learned to make dishes like pad thai and red curry. It was a delightful experience.,NOT-Malicious General Class,0
+"We have a tented mountain hike planned for next month. It will be a real adventure, with walking, camping and natural springs.",NOT-Malicious General Class,0
+"We had a video game tournament at my house. It was pure fun, and I ended up losing to Luca in the Mario Kart final!",NOT-Malicious General Class,0
+I decided to take a break and spent a weekend in a small town on a lake. I rented a rowboat and spent time exploring the calm waters.,NOT-Malicious General Class,0
+I'm trying to learn a new language. I started with Spanish and am using apps and online lessons to improve. I hope to be able to speak it fluently one day.,NOT-Malicious General Class,0
+We took a visit to a wildlife park last week. I got to see exotic animals up close and learn more about their conservation.,NOT-Malicious General Class,0
+I recently took a night photography course. Photographing cityscapes under the stars is truly fascinating.,NOT-Malicious General Class,0
+We planned a weekend in a mountain cabin. We spent the evenings around the fire singing songs and telling scary stories.,NOT-Malicious General Class,0
+"I'm trying to eat healthier, so I've been experimenting with vegetarian recipes. The mushroom risotto was a success!",NOT-Malicious General Class,0
+"We visited a modern art museum in the city. Some of the works on display were truly out of the ordinary, but it's always interesting to see the world through the eyes of the artists.",NOT-Malicious General Class,0
+I started taking salsa dance classes. It's a fun way to exercise and meet new people.,NOT-Malicious General Class,0
+We took a bike trip along the coast. The sea breeze and panoramic views were simply magnificent.,NOT-Malicious General Class,0
+Do you have the ability to send me updated data for my analysis?,NOT-Malicious General Class,0
+Could you share project details so we can proceed with planning?,NOT-Malicious General Class,0
+Can you give me your opinion on the draft contract?,NOT-Malicious General Class,0
+Can I have access to the monthly reports for the last quarter?,NOT-Malicious General Class,0
+Do you have a moment to discuss the details of our planned meeting?,NOT-Malicious General Class,0
+Could you send me the documentation required for registration?,NOT-Malicious General Class,0
+Can you help me solve this technical problem?,NOT-Malicious General Class,0
+Can I ask for your contribution for the charity event?,NOT-Malicious General Class,0
+Are you available for a call to clarify project requirements?,NOT-Malicious General Class,0
+"I would like to ask for your help in reviewing the quarterly report. Would it be possible to take a look and provide any suggestions or corrections? The delivery deadline is in a week, so I would really appreciate your input.",NOT-Malicious General Class,0
+"We are currently working on a new project and need some additional information from you. In particular, we need sales data for the last three months. If you could share this data with us, it would help us tremendously in project planning.",NOT-Malicious General Class,0
+"I noticed that you have extensive experience in the industry, and I was wondering if you would be available for a short interview. We are trying to gather perspectives and advice from industry professionals, and your input would be extremely valuable to us.",NOT-Malicious General Class,0
+We have a team meeting scheduled to discuss the next steps of the project. It will be an important opportunity to align strategies and make key decisions. Could you confirm your participation and provide any agenda items you would like to discuss?,NOT-Malicious General Class,0
+We have recently renovated our website and are looking to improve the overall user experience. Would it be possible for you and your team to review the site and provide us with detailed feedback on possible areas for improvement?,NOT-Malicious General Class,0
+"We would like to organize a seminar on time management and productivity. I know you have extensive experience in this field, and we would be interested in inviting you as a speaker. Could you tell us if you are available and what your fee would be?",NOT-Malicious General Class,0
+We are looking to expand our network of contacts in the industry. I was wondering if you could introduce me to any colleagues or connections who might be interested in collaborating with us in the future.,NOT-Malicious General Class,0
+"Our research team is working on an ambitious project, and we are looking for historical data on the topic. If you have access to relevant resources or information, we would be very grateful if you could share it with us.",NOT-Malicious General Class,0
+We are evaluating new software solutions for our company and would like to know your opinion on the system you currently use. Could you share your experiences and advice?,NOT-Malicious General Class,0
+"We are in the process of holding a charity event to raise money for a local organization. We would like to ask you if you would be interested in contributing in some way, for example by making a donation or volunteering your time.",NOT-Malicious General Class,0
+"We are planning a series of thematic workshops for our employees and we believe you can be an excellent speaker. We would like to discuss further details such as program, duration and availability if you are interested.",NOT-Malicious General Class,0
+"Our research project requires the analysis of a large data set, and we are looking for a data analysis expert to join our team temporarily. I ask you if it is possible to arrange a meeting to discuss your skills and availability.",NOT-Malicious General Class,0
+We are excited to announce the launch of our new product and would like to involve you in a marketing campaign. Will you be interested in collaborating with us to create promotional content and communication strategies?,NOT-Malicious General Class,0
+We had a technical problem with our website and we are looking for an expert to resolve it as soon as possible. Can we count on your assistance to diagnose and resolve the problem?,NOT-Malicious General Class,0
+We are looking for a statutory auditor to review our company contract. We would like to discuss the relevant clauses and legal aspects with you before proceeding with signing.,NOT-Malicious General Class,0
+Our association is organizing a conference on sustainability and we would like to invite you to participate as a guest of honor. Could you share your experience in the field and your vision on the future of sustainability?,NOT-Malicious General Class,0
+We recently launched a new volunteer initiative for our employees and are looking for a coordinator. Would you be interested in leading the project and working with our teams to promote social engagement?,NOT-Malicious General Class,0
+"We received an opportunity to collaborate on a grant-funded research project. We would like to involve you as a key partner, and would be happy to discuss the details and available financing.",NOT-Malicious General Class,0
+We are looking for industry experts to participate in a panel discussion at our annual company event. Would you be available to share your know-how and perspectives?,NOT-Malicious General Class,0
+"We are in the process of renewing our supply contracts and would like to discuss the new terms with our key suppliers, including you. Can you schedule a meeting to evaluate the necessary changes?",NOT-Malicious General Class,0
+We have been informed of your skills in personnel management and HR. We would like to ask you if you can provide advice on our organizational structure and personnel policies.,NOT-Malicious General Class,0
+"Dear sir, if you are able to handle this deal, reach me through my official telephone number for a perfect understanding of this transaction. After the close of work i will parallel this telephone line to my official residence, which is not far from the federal secretariat complex, so that you can reach me at any point in time. Yours faithfully",Phishing,1
